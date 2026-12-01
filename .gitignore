@@ -1,4 +1,14 @@
-node_modules/
-.env
-dist/
+# Compiled C output
+core
+*.o
+*.so
+*.dylib
+*.dSYM/
+a.out
+
+# Ruby / Bundler
+.bundle/
+vendor/bundle/
+
+# macOS
 .DS_Store
